@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>双目 OCC 实时预览</title>
+  <link rel="stylesheet" href="live.css?v=transparent-voxels">
+  <script defer src="three.min.js"></script>
+  <script defer src="voxel-visibility.js?v=isolation-filter"></script>
+  <script defer src="live.js?v=isolation-filter"></script>
+</head>
+<body>
+  <header><div class="wrap header-row"><div class="brand"><span aria-hidden="true"></span> 双目 OCC</div><span id="device">正在连接本地推理</span></div></header>
+  <main class="wrap">
+    <div class="title"><h1>双目相机预览</h1><div id="status" class="status" role="status">正在连接</div></div>
+    <section class="controls" aria-label="采集设置">
+      <label>来源<select id="source"><option value="camera">实时双目</option><option value="sample">本地实拍样例</option><option value="recording" disabled>同步双目录像</option></select></label>
+      <label>相机编号<input id="camera" type="number" min="0" max="9" value="1"></label>
+      <label class="wide">模型<select id="models"></select></label>
+      <label>展示方式<select id="view-mode"><option value="full">完整结果</option><option value="voxels">左图和小方块</option></select></label>
+      <button type="button" class="primary" id="start" disabled>开始预览</button>
+      <button type="button" id="stop">停止</button>
+    </section>
+    <section id="recording-controls" class="controls recording-controls" aria-label="录像设置" hidden>
+      <label>录像<select id="recordings"></select></label>
+      <button id="recording-prepare" type="button" disabled>推理整段</button>
+      <button id="recording-prev" type="button">上一帧</button>
+      <label class="recording-timeline">帧位置
+        <input id="recording-frame" type="range" min="0" max="0" value="0" aria-describedby="recording-position">
+      </label>
+      <button id="recording-next" type="button">下一帧</button>
+      <output id="recording-position" for="recording-frame"></output>
+      <output id="recording-progress" aria-live="polite"></output>
+    </section>
+    <div class="section-head stereo-head"><h2>校正双目</h2><small id="fps">等待画面</small></div>
+    <div class="pair">
+      <figure><img id="left" alt="" width="640" height="360"><figcaption>左相机</figcaption></figure>
+      <figure><img id="right" alt="" width="640" height="360"><figcaption>右相机</figcaption></figure>
+    </div>
+    <div class="section-head result-head"><h2>预测结果</h2><div class="options">
+      <label class="full-view-only">深度来源 <select id="depth-mode"><option value="depth">双目视差</option><option value="metric">DepthNet 投影深度</option></select></label>
+      <label><input id="floor" type="checkbox" checked> 地面</label>
+      <label><input id="visible" type="checkbox" checked> 左图视野</label>
+      <label title="先删除 26 邻域内没有其他障碍的体素，再计算可见表面。地面不算障碍邻居。"><input id="filter-isolated" type="checkbox"> 过滤孤立障碍</label>
+      <label class="full-view-only" title="沿左相机射线只保留首次命中的预测体素"><input id="surface" type="checkbox" checked> 仅可见表面</label>
+      <label class="full-view-only"><input id="uniform-color" type="checkbox"> 统一体素颜色</label>
+      <label class="full-view-only" id="semantic-option" hidden><input id="semantic-color" type="checkbox" checked> 四类语义着色</label>
+      <label class="full-view-only"><input id="camera-overlay" type="checkbox"> 相机叠加</label>
+      <button class="full-view-only" id="top" type="button">俯视</button>
+      <button class="full-view-only" id="reset" type="button">复位</button>
+    </div></div>
+    <div id="results" class="results"></div>
+    <p class="legend full-view-only"><span id="class-legend"><span class="orange">■</span> 障碍 <span class="green">■</span> 地面</span>
+      <span id="uniform-legend" hidden><span class="orange">■</span> 占用（地面和障碍）</span>
+      <span class="muted">· 拖动同步旋转 · 滚轮缩放 · 俯视图上方为相机前方</span></p>
+  </main>
+  <template id="result">
+    <article>
+      <div class="model-head"><h3></h3><small></small></div>
+      <div class="camera-comparison" hidden>
+        <figure class="camera-reference"><img class="camera-original" alt="校正后的左相机画面" width="640" height="360"><figcaption>校正左图</figcaption></figure>
+        <figure class="camera-prediction">
+          <div class="camera-layer">
+            <img class="camera-background" alt="叠加 OCC 的左相机画面" width="640" height="360">
+            <canvas class="camera-markers" width="640" height="360" aria-label="OCC 可见体素投影"></canvas>
+            <canvas class="camera-cubes" width="640" height="360" aria-label="左目视角下的 OCC 立方体" hidden></canvas>
+            <span class="camera-cubes-error" hidden>浏览器无法使用 WebGL 渲染立方体</span>
+          </div>
+          <figcaption>左图叠加 OCC 预测</figcaption>
+        </figure>
+      </div>
+      <div class="outputs">
+        <figure class="depth"><img alt="预测深度" width="640" height="360"><figcaption>
+          <span class="depth-scale"><b>0 m</b><i></i><b></b></span><span class="probe">移动鼠标查看距离</span>
+        </figcaption></figure>
+        <figure class="occ"><div class="world"></div><figcaption class="voxel-count">3D OCC · 左目坐标</figcaption></figure>
+        <figure class="bev"><canvas width="80" height="64" aria-label="俯视 BEV"></canvas><figcaption>BEV · 3 cm 体素</figcaption></figure>
+      </div>
+      <p class="semantic-legend" hidden></p>
+    </article>
+  </template>
+</body>
+</html>

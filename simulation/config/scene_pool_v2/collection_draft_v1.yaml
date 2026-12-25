@@ -1,0 +1,245 @@
+# 初步采集方案，只作讨论和预算；不启动采集，不表示随机布局或筛选器已经实现。
+version: 1
+status: discussion_draft
+capture_enabled: false
+
+# 用户已确认：正式采集时单独保存地毯标签；现在不采集、不改已有深度或占用类别。
+confirmed_material_label_requirements:
+  carpet_label_required_for_formal_capture: true
+  implementation_status: pending_before_formal_capture
+  per_eye_carpet_and_known_masks: true
+  bev_carpet_and_known_masks: true
+  keep_source_asset_material_and_instance_mapping: true
+  keep_raw_depth_and_geometric_occupancy: true
+  flat_carpet_geometric_class: floor
+  stairs_or_folded_carpet_geometric_class: follow_actual_geometry
+  unobserved_material: unknown_not_non_carpet
+  labeling_preflight_required_before_formal_capture: true
+  object_examples_are_not_mandatory_additions: true
+# 首批约1500组完成质检后，新增约5–7万组，最终数量随可用视角与覆盖调整。
+first_batch_reference_pairs: 1500
+formal_capture_start: after_first_batch_quality_pass
+estimated_additional_pair_range: [50000, 70000]
+estimated_additional_range_is_quota_or_limit: false
+sample_count_reporting_unit: stereo_pair
+existing_2000_role: pilot_archive_unchanged
+source_scene_count: 15
+authored_shared_room_layout_count: 2
+user_discussed_scene_count_approximate: 20
+planned_source_scenes: null
+excluded_until_fixed: []
+region_exclusion_policy_files: [config/audit20_v1/office_capture_exclusions.json]
+
+# 现有20组级场景检查是历史审查；不据此启动下一轮采集。
+initial_audit:
+  status: historical_scene_review
+  pairs_per_source_scene: 20
+  current_review_pairs_after_exclusions: 337
+  included_in_formal_dataset: only_after_label_and_quality_acceptance
+  prerequisites: [source_scale_and_labels_checked, pose_and_layout_sampler_ready]
+
+# 不设全局或逐场景硬配额；覆盖仍有明显缺口时补采，新增内容趋于重复时停止。
+scene_quota_policy: adaptive_to_coverage_gaps_and_marginal_novelty
+scene_quotas: {}
+
+# 全量采集按源场景连续完成机位与布局，达到覆盖要求后再加载下一场景。
+bulk_capture_schedule:
+  scene_order: finish_current_source_scene_before_loading_next
+  base_scene_loading: keep_loaded_across_poses_and_layouts
+  layout_edits: apply_to_props_on_loaded_base_scene
+  next_scene_poses: prepare_while_current_scene_renders
+  implementation_status: layout_reuse_pending_validation
+
+# 自建会议室/陈列区共用房间和训练划分，不另加独立场景配额。
+shared_room_budget:
+  source_scene: r2-simple-room
+  allocation: adaptive_without_fixed_counts
+  variants: [original_room, conference_layout, shelf_display_layout]
+
+# 原始/新增比例按场景特点调整，不统一固定40%；保留自然空地不等于原始布局占比。
+# 新 GRScenes 正式批次的渲染抽样和逐组复核并行度。
+production_throughput:
+  direct_expansion_spp_weights: [0.2, 0.4, 0.4]  # 32、64、128 SPP
+  review_workers: 4
+
+layout_targets:
+  original: null
+  light_additions: null
+  local_clutter: null
+  interpretation: scene_specific_soft_preferences_adjusted_by_visible_content_coverage
+  light_additions_count: null
+  local_clutter_count: null
+  object_count_policy: local_density_scene_function_and_diversity_without_forcing_clutter
+  sparse_warehouse_original_fraction_reference: [0.10, 0.20]
+  sparse_warehouse_reference_is_mandatory: false
+  distinguish_original_layout_fraction_from_open_space_view_fraction: true
+  preserve_open_ground_and_passages: true
+  available_props: [carton, box, box-alt, chair, chair-simple, armchair, trash, book, book-open, bottle, bottle-b, plastic-cup, cable, cloth]
+  bulk_prop_placement:
+    candidates_per_layout: 60
+    count_range: [2, 4]
+    grscenes_candidates_per_layout: 28
+    grscenes_count_range: [1, 3]
+    grscenes_original_fraction: [0.40, 0.90]
+    grscenes_layout_cell_m: 1.5
+    warehouse_count_range: [7, 9]
+    warehouse_supplement_candidates: 240
+    distance_m: [0.55, 1.6]
+  dense_prop_resampling:
+    warehouse:
+      maximum_candidates: 3400
+      candidates_per_layout: 42
+      layout_cell_m: 2.0
+      count_range: [15, 15]
+      distance_m: [0.45, 2.6]
+      minimum_placed: 6
+      minimum_visible: 3
+    modern:
+      maximum_candidates: 350
+      candidates_per_layout: 24
+      layout_cell_m: 1.3
+      count_range: [3, 6]
+      distance_m: [0.45, 1.8]
+      minimum_placed: 2
+      minimum_visible: 1
+  grouped_furniture_edits: only_after_whole_object_grouping_and_clearance_validation
+  no_unavailable_shoes_or_garments_claimed: true
+  fixed_geometry_materials_lights_across_eyes: true
+  same_layout_poses: null
+  poses_per_layout_policy: determined_by_novel_visible_content_not_fixed_count
+  sampler_ready: false
+
+# 采用已有标定，机位相对实际支撑地面；偏航按场景可见区域与目标采样。
+camera:
+  capture_size: [640, 360]
+  minimum_forward_clearance_m: 0.20
+  height_above_ground_m: [0.12, 0.40]
+  height_coverage_bands_m: [[0.12, 0.18], [0.18, 0.30], [0.30, 0.40]]
+  primary_height_band_m: [0.18, 0.30]
+  pitch_down_deg: [-5, 10]
+  roll_deg: [-3, 3]
+  heading_policy: diverse_valid_directions_including_furniture_under_furniture_passages_corners_and_open_ground
+  deduplication: spatial_pose_and_visible_content_joint_review
+  hard_minimum_translation_between_all_frames: null
+
+# 用户最新确认：联合随机采样，允许适量同机位变体，控制同一视角大量重复；不强制每机位唯一。
+diversity_policy:
+  implementation_status: pending_before_formal_capture
+  sampling_method: joint_random_camera_layout_lighting_and_material_with_coverage_balancing
+  sample_distinct_camera_poses_before_assigning_layouts: false
+  camera_pose_registry_scope: all_layouts_of_each_source_scene
+  # 三项差值同时小于阈值时，才跳过相似机位。
+  pose_deduplication:
+    horizontal_m: 0.15
+    vertical_m: 0.05
+    yaw_deg: 15
+  per_point_coverage:
+    position_cell_m: 0.35
+    headings_per_point: 8
+    max_views_per_point: 3
+    height_variant_probability: 0.30
+    composition:
+      architecture_distance_m: 3.0
+      architecture_ray_limit: 8
+      anomalous_panel_ray_limit: 2
+      architecture_max_fraction: 0.55
+      minimum_object_fraction: 0.03
+  require_every_camera_pose_unique: false
+  routine_appearance_or_object_variants_per_pose: null
+  same_pose_light_material_spp_or_object_variants: allowed_in_moderation_in_formal_dataset
+  extensive_cartesian_variant_sweeps_at_one_pose: avoid
+  repeated_view_group_policy: soft_limit_and_downsample_overrepresented_similar_views
+  repeated_view_limit_status: tune_after_preview_not_fixed_by_this_draft
+  exact_pose_uniqueness_is_sufficient: false
+  content_deduplication_scope: across_layouts_and_appearance_variants_of_source_scene
+  compare: [camera_position_and_orientation, common_visible_surfaces, depth_structure, obstacle_visibility_and_coverage, rgb_similarity]
+  changes_outside_camera_view_count_as_novelty: false
+  small_object_or_appearance_changes: allow_some_but_do_not_justify_large_repeated_view_groups
+  appearance_difference_alone_counts_as_new_geometry: false
+  preserve_natural_open_space_with_distinct_spatial_and_view_coverage: true
+  threshold_status: tune_on_small_review_set_before_formal_capture
+  scene_capacity_and_coverage_review: true
+  stop_rule: primary_coverage_sufficient_and_additional_views_predominantly_redundant
+  declining_novelty_with_remaining_coverage_gaps: resample_undercovered_conditions
+  insufficient_capacity_action: stop_sampling_this_scene_or_expand_independent_sources
+
+# “覆盖”针对主要可见条件，不能声称连续位姿和任意物体组合已穷尽。
+coverage_policy:
+  implementation_status: pending_before_formal_capture
+  dimensions: [valid_spatial_regions, camera_directions_and_low_viewpoints, object_shape_families, object_size_and_distance, occlusion_and_under_furniture, empty_sparse_and_dense_views, surface_materials_including_carpet, normal_and_mild_dim_lighting]
+  adapt_sampling_to_undercovered_conditions: true
+  review_per_scene_and_global_distributions: true
+  no_exhaustive_cartesian_product: true
+  avoid_large_same_view_groups: true
+  formal_capture_enabled: false
+
+# 结合样本、实例和独立场景数判断类别覆盖，数量差距明显的类别可适量补采。
+semantic_class_balance:
+  policy: modestly_oversample_substantially_underrepresented_classes
+  review_by: [valid_samples, distinct_instances, independent_source_scenes]
+
+# 按一对左右图计一组。纯空旷样本按视角多样性保留，参考范围仅用于估算。
+pure_open_samples:
+  definition: floor_dominant_view_without_meaningful_obstacle_or_boundary_structure
+  reference_sample_range: [1000, 2000]
+  maximum_stereo_pairs: 3000
+
+# 这是目标障碍物的距离分层，不能解释成所有像素深度截断或每张图都必须有近障碍。
+distance_targets:
+  enforcement: soft_global_reference_adjustable_for_scene_coverage
+  target_object_axial_depth_conditional_on_obstacle_views:
+    0.2_to_0.5m: 0.20
+    0.5_to_1m: 0.30
+    1_to_2m: 0.30
+    2_to_3m: 0.20
+  beyond_3m_pixels: retain_full_raw_depth_within_sensor_clip_range
+  below_0.2m_returns: retain_raw_valid_depth_and_separate_from_network_bin_limits
+  object_size_coverage: low_obstacles_small_items_chair_legs_medium_boxes_large_furniture
+  quotas_require_instance_and_depth_statistics: true
+
+# 保留此前比例作为起点，先同点位核对本轮材质的噪点、反光和阴影。
+appearance:
+  normal_lighting_fraction: 0.90
+  mild_dim_fraction: 0.10
+  very_dark_or_night: false
+  spp_random_values: [32, 64, 128]
+  spp_random_probabilities: [0.20, 0.40, 0.40]
+  spp_schedule_ready: false
+  validate_same_pose_quality_before_batch: true
+  surface_variants_fixed_per_layout: true
+  original_low_texture_walls: retain_when_scene_context_supports_depth
+  texture_added_does_not_prove_depth_observability: true
+
+# 保存原始证据，网络的3m范围、深度桶和3cm体素是可重新生成的派生设置。
+archive:
+  paired_rgb: true
+  full_axial_depth: true
+  camera_intrinsics_extrinsics: true
+  semantic_and_instance_ids_and_mappings: true
+  material_risk_and_validity_masks: true
+  scene_and_layout_recipes_seeds_lighting_and_render_settings: true
+  scene_geometry_materials_and_dependencies_once_per_version: true
+  derived_occupancy_grid:
+    extent_forward_left_up_m: [[0, 3], [-1.5, 1.5], [-0.48, 0.48]]
+    voxel_m: 0.03
+    definition: visible_surface_free_ray_unknown_elsewhere
+
+# 难例不单凭传统双目匹配失败就剔除；纯色满屏等明显信息不足与正常弱纹理分开处理。
+quality:
+  reject: [black_geometry_void, camera_intersection, floating_or_interpenetrating_added_objects, unsynchronized_stereo, invalid_calibration_or_labels]
+  exclude_plain_wall_closeup_without_depth_cues: true
+  preserve_legitimate_open_space: true
+  weak_texture_glass_reflections: review_separately_with_material_risk_not_automatic_match_failure_rejection
+  observability_filter_implemented: false
+  keep_rejection_reasons_and_review_examples: true
+
+# 按源建筑分组，不让同房间的换物体/换材质版本跨训练与验证测试。
+split:
+  unit: independent_source_scene
+  approximate_train_validation_test_scene_fraction: [0.70, 0.15, 0.15]
+  freeze_before_training: true
+  shared_room_variants_stay_together: true
+  actual_scene_assignment: pending
+
+# 所有自动化能力仍须实际接入和验证，本文件不是已运行采集任务。
+next_steps: [review_and_choose_assets, implement_and_validate_carpet_labels_and_random_layout_pose_sampling, inspect_coverage_and_redundancy_before_formal_capture, adapt_sampling_to_remaining_coverage_gaps]

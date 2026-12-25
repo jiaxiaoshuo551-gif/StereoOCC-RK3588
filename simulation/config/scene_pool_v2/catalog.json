@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "updated": "2026-12-07",
+  "new_candidates": [
+    {
+      "id": "bathroom",
+      "title": "浴室 · 陶瓷与玻璃",
+      "source_title": "Contemporary Bathroom",
+      "author": "Mareck",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/bathroom.zip",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "living-room",
+      "title": "客厅 · 灰白家具",
+      "source_title": "The Grey & White Room",
+      "author": "Wig42",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/living-room.zip",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "bedroom",
+      "title": "卧室 · 床与家具",
+      "source_title": "Bedroom",
+      "author": "SlykDrako",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/bedroom.zip",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "kitchen",
+      "title": "厨房 · 橱柜与台面",
+      "source_title": "Country Kitchen",
+      "author": "Jay-Artist",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/kitchen.zip",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "staircase2",
+      "title": "玄关与楼梯厅",
+      "source_title": "Modern Hall",
+      "author": "NewSee2l035",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/staircase2.zip",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "bathroom2",
+      "title": "浴室 · 家具与反光",
+      "source_title": "Salle de bain",
+      "author": "nacimus",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/bathroom2.zip",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "candidate",
+      "acceptance": false
+    },
+    {
+      "id": "house",
+      "title": "多房间住宅",
+      "source_title": "Victorian Style House",
+      "author": "MrChimp2313",
+      "source_page": "https://benedikt-bitterli.me/resources/",
+      "archive_url": "https://benedikt-bitterli.me/resources/mitsuba/house.zip",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "status": "candidate",
+      "acceptance": false
+    }
+  ]
+}

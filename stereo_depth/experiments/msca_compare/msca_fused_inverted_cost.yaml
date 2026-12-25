@@ -1,0 +1,38 @@
+# 入口先聚合再压缩，两段下采样改用 LightStereo 式倒残差。
+data: data/SceneFlow/data
+manifests: data/SceneFlow/mirror/prepared
+output: runs/msca_compare/msca_fused_inverted_cost
+size_hw: [360, 640]
+val_sequence_fraction: 0.03
+seed: 42
+loader_seed: 42
+backbone: mobilenet_v2
+imagenet: false
+groups: 4
+candidates: 32
+cost_channels: [64, 96, 128]
+msca: true
+msca_fused_context: true
+cost_inverted_expansion: 4
+spatial_upsampling: true
+reg_weight: 0.5
+ce_weight: 1.0
+beta_px: 1.0
+zoom_max: 1.10
+brightness: 0.15
+eye_gain: 0.03
+epochs: 100
+batch: 16
+accumulate: 1
+encoder_lr: 0.0001
+head_lr: 0.0003
+weight_decay: 0.001
+warmup_steps: 1500
+min_lr_ratio: 0.05
+clip_grad: 1.0
+workers: 14
+prefetch: 3
+bf16: true
+compile: true
+channels_last: true
+tb_log_steps: 20

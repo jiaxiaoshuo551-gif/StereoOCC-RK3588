@@ -1,0 +1,504 @@
+[
+  {
+    "id": "dining",
+    "family": "legacy",
+    "source_scene": "dining",
+    "group": "dining",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/dining_paint_v3.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/dining"
+    ]
+  },
+  {
+    "id": "modern",
+    "family": "legacy",
+    "source_scene": "modern",
+    "group": "modern",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/modern_floor_wood_floor_matte_v2.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/modern"
+    ]
+  },
+  {
+    "id": "white",
+    "family": "legacy",
+    "source_scene": "white",
+    "group": "white",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/white_paint_v3.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/white"
+    ]
+  },
+  {
+    "id": "office",
+    "family": "legacy",
+    "source_scene": "office",
+    "group": "office",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/office_audit20_normal_lights_v5.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/office_allowed_regions_v6"
+    ]
+  },
+  {
+    "id": "warehouse",
+    "family": "legacy",
+    "source_scene": "warehouse",
+    "group": "warehouse",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/isaac45/Isaac/Environments/Simple_Warehouse/warehouse.usd",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/warehouse"
+    ]
+  },
+  {
+    "id": "pool-bathroom",
+    "family": "legacy",
+    "source_scene": "pool-bathroom",
+    "group": "pool-bathroom",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/pool_bathroom_preview_v2.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-bathroom"
+    ]
+  },
+  {
+    "id": "pool-living-room",
+    "family": "legacy",
+    "source_scene": "pool-living-room",
+    "group": "pool-living-room",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/pool_living_room_paint_finish_v4.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-living-room"
+    ]
+  },
+  {
+    "id": "pool-bedroom",
+    "family": "legacy",
+    "source_scene": "pool-bedroom",
+    "group": "pool-bedroom",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/pool_bedroom_paint_finish_v4.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-bedroom"
+    ]
+  },
+  {
+    "id": "pool-kitchen",
+    "family": "legacy",
+    "source_scene": "pool-kitchen",
+    "group": "pool-kitchen",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/pool_kitchen_paint_finish_v4.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-kitchen"
+    ]
+  },
+  {
+    "id": "pool-staircase2",
+    "family": "legacy",
+    "source_scene": "pool-staircase2",
+    "group": "pool-staircase2",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/staircase_audit20_normal_lights_v2.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-staircase2_normal_v3"
+    ]
+  },
+  {
+    "id": "pool-bathroom2",
+    "family": "legacy",
+    "source_scene": "pool-bathroom2",
+    "group": "pool-bathroom2",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/pool_bathroom2_preview_v2.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-bathroom2"
+    ]
+  },
+  {
+    "id": "pool-house",
+    "family": "legacy",
+    "source_scene": "pool-house",
+    "group": "pool-house",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/house_audit20_dark_rooms_v2.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/pool-house_normal_v2"
+    ]
+  },
+  {
+    "id": "r2-classroom",
+    "family": "legacy",
+    "source_scene": "r2-classroom",
+    "group": "r2-classroom",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/r2_classroom_paint_finish_v4.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/r2-classroom_adjusted"
+    ]
+  },
+  {
+    "id": "r2-simple-room",
+    "family": "legacy",
+    "source_scene": "r2-simple-room",
+    "group": "r2-simple-room",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/round2_simple_room_v4.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/r2-simple-room"
+    ]
+  },
+  {
+    "id": "r2-conference",
+    "family": "legacy",
+    "source_scene": "r2-conference",
+    "group": "r2-simple-room",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/round2_conference_v3.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/r2-conference"
+    ]
+  },
+  {
+    "id": "r2-shelf-display",
+    "family": "legacy",
+    "source_scene": "r2-shelf-display",
+    "group": "r2-simple-room",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/round2_shelf-display_v3.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/r2-shelf-display"
+    ]
+  },
+  {
+    "id": "r2-hospital",
+    "family": "legacy",
+    "source_scene": "r2-hospital",
+    "group": "r2-hospital",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/scene_library_v2/r2_hospital_audit20_normal_lights_v1.usda",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/audit20_v1/r2-hospital_adjusted"
+    ]
+  },
+  {
+    "id": "commercial",
+    "family": "grscenes",
+    "source_scene": "MWHLEPQKTIFZIAABAAAAAAA8_usd",
+    "group": "MWHLEPQKTIFZIAABAAAAAAA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/grscenes_commercial/commercial_preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_commercial_preview",
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/commercial"
+    ]
+  },
+  {
+    "id": "home",
+    "family": "grscenes",
+    "source_scene": "MWAX5JYKTKJZ2AABAAAAAAQ8_usd",
+    "group": "MWAX5JYKTKJZ2AABAAAAAAQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/assets/grscenes_probe/probe_home_daylight_v4.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_feasibility_v5",
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/home_corrected"
+    ]
+  },
+  {
+    "id": "MVUHLWYKTKJ5EAABAAAAACA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHLWYKTKJ5EAABAAAAACA8_usd",
+    "group": "MVUHLWYKTKJ5EAABAAAAACA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHLWYKTKJ5EAABAAAAACA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHLWYKTKJ5EAABAAAAACA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHLWYKTKJ5EAABAAAAAEI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHLWYKTKJ5EAABAAAAAEI8_usd",
+    "group": "MVUHLWYKTKJ5EAABAAAAAEI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAEI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAEI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAADI8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAADI8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAADI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAADA8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAADA8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAADA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAADQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAADQ8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAADQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAADY8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAADY8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAADY8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADY8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAADY8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAAEA8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAAEA8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAAEA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAAEA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAAEA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MV7J6NIKTKJZ2AABAAAAAEI8_usd",
+    "family": "grscenes",
+    "source_scene": "MV7J6NIKTKJZ2AABAAAAAEI8_usd",
+    "group": "MV7J6NIKTKJZ2AABAAAAAEI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MV7J6NIKTKJZ2AABAAAAAEI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MV7J6NIKTKJZ2AABAAAAAEI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAAA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAAA8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAAA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAAI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAAI8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAAI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAAQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAAQ8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAAQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAAY8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAAY8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAAY8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAY8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAAY8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAABA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAABA8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAABA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAABI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAABI8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAABI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAABQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAABQ8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAABQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAABY8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAABY8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAABY8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABY8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAABY8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAACA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAACA8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAACA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAACI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAACI8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAACI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAACQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAACQ8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAACQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAACY8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAACY8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAACY8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACY8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAACY8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAADA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAADA8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAADA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAADI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAADI8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAADI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAADY8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAADY8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAADY8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADY8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAADY8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAEA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAEA8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAEA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAEA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAEA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUCSQAKTKJ5EAABAAAAAEI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUCSQAKTKJ5EAABAAAAAEI8_usd",
+    "group": "MVUCSQAKTKJ5EAABAAAAAEI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAEI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUCSQAKTKJ5EAABAAAAAEI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHL5YKTKJ5EAABAAAAAAA8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHL5YKTKJ5EAABAAAAAAA8_usd",
+    "group": "MVUHL5YKTKJ5EAABAAAAAAA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAA8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHL5YKTKJ5EAABAAAAAAI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHL5YKTKJ5EAABAAAAAAI8_usd",
+    "group": "MVUHL5YKTKJ5EAABAAAAAAI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHL5YKTKJ5EAABAAAAAAQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHL5YKTKJ5EAABAAAAAAQ8_usd",
+    "group": "MVUHL5YKTKJ5EAABAAAAAAQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHL5YKTKJ5EAABAAAAAAQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHLWYKTKJ5EAABAAAAAAI8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHLWYKTKJ5EAABAAAAAAI8_usd",
+    "group": "MVUHLWYKTKJ5EAABAAAAAAI8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAAI8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAAI8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MVUHLWYKTKJ5EAABAAAAAAQ8_usd",
+    "family": "grscenes",
+    "source_scene": "MVUHLWYKTKJ5EAABAAAAAAQ8_usd",
+    "group": "MVUHLWYKTKJ5EAABAAAAAAQ8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAAQ8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MVUHLWYKTKJ5EAABAAAAAAQ8_usd_web_samples"
+    ]
+  },
+  {
+    "id": "MWAX5JYKTKJZ2AABAAAAAEA8_usd",
+    "family": "grscenes",
+    "source_scene": "MWAX5JYKTKJZ2AABAAAAAEA8_usd",
+    "group": "MWAX5JYKTKJZ2AABAAAAAEA8_usd",
+    "usd": "/root/autodl-tmp/stereo_occ_sim/cache/grscenes_audit/MWAX5JYKTKJZ2AABAAAAAEA8_usd/preview_offline.usdc",
+    "preview_data": [
+      "/root/autodl-tmp/stereo_occ_sim/data/grscenes_audit/MWAX5JYKTKJZ2AABAAAAAEA8_usd_web_samples"
+    ]
+  }
+]

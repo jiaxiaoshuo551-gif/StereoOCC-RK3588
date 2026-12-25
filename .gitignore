@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+.env*
+.venv/
+.vscode/
+.idea/
+runs/
+data/
+assets/
+*.tmp
+*.pem
+*.key
+occ_live
+reference_board_*.bin
+recording_cache/
+captures/

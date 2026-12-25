@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "ignore_index": 255,
+  "classes": [
+    {"id": 0, "name": "floor", "label": "地面", "color": "#558CBB", "source": ["ground", "floor"]},
+    {"id": 1, "name": "carpet", "label": "地毯", "color": "#BA62A6", "source": ["carpet", "rug", "doormat"]},
+    {"id": 2, "name": "wall", "label": "墙与柱", "color": "#B0B5C3", "source": ["wall", "column"]},
+    {"id": 3, "name": "door", "label": "门", "color": "#A67B5B", "source": ["door"]},
+    {"id": 4, "name": "window", "label": "窗", "color": "#68CBD5", "source": ["window"]},
+    {"id": 5, "name": "ceiling", "label": "天花板", "color": "#D4C8C2", "source": ["ceiling"]},
+    {"id": 6, "name": "threshold", "label": "门槛", "color": "#C4BB43", "source": ["threshold"]},
+    {"id": 7, "name": "table", "label": "桌与柜台", "color": "#F3A033", "source": ["table", "desk", "teatable", "counter"]},
+    {"id": 8, "name": "chair", "label": "椅凳", "color": "#EF665B", "source": ["chair", "stool", "sofa_chair", "sofachair"]},
+    {"id": 9, "name": "sofa", "label": "沙发", "color": "#7771C3", "source": ["sofa", "couch"]},
+    {"id": 10, "name": "bed", "label": "床", "color": "#AC686F", "source": ["bed"]},
+    {"id": 11, "name": "storage", "label": "柜架", "color": "#50A88F", "source": ["cabinet", "bookshelf", "shelf", "chestofdrawers", "nightstand", "shoecabinet", "shoe_cabinet", "sideboardcabinet", "tvstand", "tv_stand"]},
+    {"id": 12, "name": "appliance", "label": "电器", "color": "#7B8495", "source": ["refrigerator", "washingmachine", "dishwasher", "microwave", "electriccooker", "oven", "tv", "monitor", "fan"]},
+    {"id": 13, "name": "sanitary", "label": "卫浴设施", "color": "#6A9DDD", "source": ["toilet", "bathtub", "sink", "faucet"]},
+    {"id": 14, "name": "plant", "label": "植物", "color": "#7EB34A", "source": ["plant"]},
+    {"id": 15, "name": "small_object", "label": "小物件", "color": "#E9CB77", "source": ["shoe", "toy", "clothes", "towel", "box", "basket", "backpack", "trashcan", "book", "bottle", "cup", "bowl", "plate", "pot", "pan", "tray", "pillow", "keyboard", "mouse", "pen", "laptop", "telephone"]}
+  ],
+  "verified_flat_carpets": {
+    "MV7J6NIKTKJZ2AABAAAAADI8_usd": {
+      "a80394c95a7875638747dbc865485c65": 0.010,
+      "16d9bc7b595194a9b4c8df8335a8e93e": 0.008
+    }
+  },
+  "flat_plane_tolerance_m": 0.002
+}

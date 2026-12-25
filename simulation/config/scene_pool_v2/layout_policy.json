@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "scope": "future_scene_library_collection",
+  "excluded_additions": [],
+  "allowed_additions": [
+    "box",
+    "box-alt",
+    "book",
+    "book-open",
+    "bottle",
+    "bottle-b",
+    "plastic-cup",
+    "shoe",
+    "slipper",
+    "cable",
+    "cloth",
+    "clothing",
+    "towel"
+  ],
+  "allowed_furniture_edits": [
+    "translate_whole_table",
+    "rotate_whole_table",
+    "translate_whole_chair",
+    "rotate_whole_chair"
+  ],
+  "asset_readiness": {
+    "box": "existing_asset_pending_new_scene_review",
+    "box-alt": "existing_asset_pending_new_scene_review",
+    "book": "existing_asset_pending_new_scene_review",
+    "book-open": "existing_asset_pending_new_scene_review",
+    "bottle": "existing_asset_pending_new_scene_review",
+    "bottle-b": "existing_asset_pending_new_scene_review",
+    "plastic-cup": "existing_asset_pending_new_scene_review",
+    "shoe": "asset_not_integrated",
+    "slipper": "asset_not_integrated",
+    "whole_furniture_edits": "requires_per_scene_grouping_and_validation",
+    "cable": "existing_curve_geometry_pending_scene_review",
+    "cloth": "existing_wrinkled_sheet_geometry_pending_scene_review",
+    "clothing": "use_when_actual_asset_available",
+    "towel": "use_when_actual_asset_available"
+  },
+  "assignment_unit": "scene_layout",
+  "same_layout_fixed_across_eyes_and_poses": true,
+  "preserve_original_layout_samples": true,
+  "original_layout_fraction": null,
+  "placement_rules": [
+    "空旷区域也要原样保留；只对部分布局增加物体，按局部密度调整，保留自然空地和通道",
+    "鞋放门口或床边等合理位置，书本纸箱瓶子按场景用途放置",
+    "整体移动家具，不能拆散桌椅部件",
+    "确认接触、承托、碰撞及相机可行区域，无穿模或悬浮",
+    "布局确定后采多机位，每个布局统一重新生成双目RGB、深度、实例和占用标签",
+    "同一独立场景的所有布局固定在同一训练验证测试划分",
+    "机位、布局、灯光和材质联合随机；允许适量同机位改亮度或加物体，跨布局检查实际可见内容，限制同一或近似视角大量重复，不强制每个机位唯一。"
+  ],
+  "bulk_sampler_implemented": false,
+  "bulk_capture_enabled": false,
+  "historical_2000_unchanged": true,
+  "user_clarification": "已有线缆、布片等继续使用，无须排除；衣物毛巾按实际资产类型记录，不将简化布片冒充完整衣物模型。",
+  "preserve_natural_open_space": true,
+  "all_sparse_layouts_require_additions": false,
+  "open_space_sampling_policy": "保留有价值的空地、通道和无近障碍视角；原始布局比例按场景灵活调整，空旷仓库可参考10%–20%，不是硬指标。新增布局仍可保留空旷视角，按覆盖和新增信息决定采样数量。",
+  "available_furniture_assets": [
+    "chair",
+    "chair-simple",
+    "armchair",
+    "carton",
+    "trash"
+  ],
+  "furniture_asset_status": "existing_asset_library_verified; new_scene_automatic_layout_sampler_not_integrated",
+  "pose_sampling_policy": {
+    "scope": "all_layouts_of_same_source_scene",
+    "sampling_method": "joint_random_camera_layout_lighting_material_with_coverage_balancing",
+    "require_every_camera_pose_unique": false,
+    "same_pose_variants": "allowed_in_moderation_in_formal_dataset",
+    "avoid": "large_groups_of_same_or_near_identical_viewpoints",
+    "duplicate_control": "soft_limit_and_downsample_overrepresented_similar_views",
+    "fixed_poses_per_layout": null,
+    "limits_status": "tune_after_preview",
+    "implementation_status": "pending"
+  },
+  "layout_allocation_policy": {
+    "mode": "scene_specific_adaptive",
+    "fixed_global_original_fraction": null,
+    "warehouse_original_fraction_reference": [
+      0.1,
+      0.2
+    ],
+    "reference_is_mandatory": false,
+    "preserve_natural_open_views": true,
+    "open_views_are_not_equivalent_to_original_layout_views": true,
+    "goal": "diverse_valid_visible_content_and_primary_condition_coverage"
+  },
+  "quantity_policy": {
+    "hard_total": null,
+    "hard_scene_quotas": null,
+    "user_estimate": [
+      40000,
+      60000
+    ],
+    "estimate_user_wording": "images",
+    "estimate_is_limit_or_target": false,
+    "reporting_unit": "stereo_pair",
+    "stop_when": "primary_coverage_sufficient_and_additional_samples_predominantly_redundant",
+    "remaining_gaps": "resample_undercovered_conditions"
+  }
+}

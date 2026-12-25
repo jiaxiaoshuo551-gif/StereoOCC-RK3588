@@ -1,0 +1,18 @@
+{
+  "scenes": {
+    "r2-classroom": {
+      "pose_ids": [2],
+      "reason": "近距离均匀墙面几乎占满图像，缺少稳定双目对应和可辨识结构；材质微细节不能替代测距可观测性。",
+      "display_eligible": false,
+      "formal_training_candidate": false,
+      "original_archive_retained": true
+    }
+  },
+  "future_sampling_requirements": [
+    "正常空旷场景保留，不能把空旷等同于缺乏测距信息",
+    "结合图像结构、左右匹配与遮挡检查深度可观测性，不能仅因有GT就接收",
+    "墙面样本应覆盖自然表面细节、墙地交界、转角或上下文，不靠夸张纹理制造匹配",
+    "近乎完全不可判距的白墙特写不作为普通精确深度监督样本；若后续设计不确定性任务，单独登记用途"
+  ],
+  "bulk_observability_filter_implemented": false
+}

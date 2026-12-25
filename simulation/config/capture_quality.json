@@ -1,0 +1,102 @@
+{
+  "black_max_rgb": 8,
+  "minimum_void_component_fraction": 0.00028,
+  "minimum_void_component_pixels": 64,
+  "maximum_black_fraction": 0.85,
+  "review_dark_component_fraction": 0.02,
+  "transparent_reject_fraction": 0.05,
+  "stereo_texture": {
+    "window_pixels_at_640": 15,
+    "minimum_horizontal_gradient": 0.85,
+    "maximum_flat_component_fraction": 0.65,
+    "maximum_flat_center_fraction": 0.72,
+    "minimum_uniform_color_fraction": 0.90,
+    "uniform_color_tolerance": 24,
+    "bright_min_rgb": 235,
+    "maximum_bright_flat_fraction": 0.80,
+    "dominant_surface_distance_m": 1.0,
+    "maximum_dominant_near_flat_fraction": 0.68,
+    "maximum_flat_wall_component_fraction": 0.42,
+    "maximum_flat_wall_fraction": 0.48,
+    "maximum_flat_scene_component_fraction": 0.72,
+    "maximum_flat_scene_center_fraction": 0.86,
+    "minimum_flat_scene_depth_fraction": 0.45,
+    "wall_texture_distance_m": 3.0,
+    "close_surface_m": 0.50,
+    "maximum_close_flat_fraction": 0.32,
+    "minimum_textured_floor_fraction": 0.04,
+    "minimum_textured_fraction": 0.30
+  },
+  "scene_stereo_texture": {
+    "MVUCSQAKTKJ5EAABAAAAAEA8_usd": {
+      "low_texture_floor_assets": ["69a0a82f2c082c5f278f0f6ef93a3ea9"],
+      "maximum_low_texture_floor_fraction": 0.35
+    },
+    "MVUCSQAKTKJ5EAABAAAAADY8_usd": {
+      "avoid_architecture_framing": true,
+      "wall_like_assets": ["e600891ee09e69484289b44cc58683c0", "2d677fcfc36693d057e32510d1875217"]
+    },
+    "pool-kitchen": {
+      "maximum_flat_wall_component_fraction": 0.36
+    },
+    "pool-staircase2": {
+      "maximum_flat_wall_component_fraction": 0.32
+    },
+    "MVUHL5YKTKJ5EAABAAAAAAA8_usd": {
+      "check_cabinet_framing": true,
+      "wall_like_assets": ["5c0464a94d27c59095f6eb076364ff75"],
+      "maximum_flat_wall_fraction": 0.60
+    },
+    "MVUHLWYKTKJ5EAABAAAAAAI8_usd": {
+      "check_cabinet_framing": true,
+      "maximum_flat_cabinet_fraction": 0.50
+    },
+    "MWAX5JYKTKJZ2AABAAAAAEA8_usd": {
+      "bright_min_rgb": 220,
+      "maximum_bright_flat_fraction": 0.68,
+      "check_cabinet_framing": true,
+      "low_texture_floor_assets": [
+        "2b4d246a452a3478e93272803008f88f",
+        "cbc42a0672868f658a5a6e0d44caf0c5",
+        "4b114ac7b03323aaff324ddc62b86776",
+        "c682468b7aa73951fa56c58e28dda9a3"
+      ],
+      "maximum_low_texture_floor_fraction": 0.25
+    }
+  },
+  "scene_pose_composition": {
+    "MVUCSQAKTKJ5EAABAAAAADY8_usd": {
+      "minimum_center_object_rays": 2,
+      "maximum_center_architecture_rays": 3
+    }
+  },
+  "excluded_pose_views": {
+    "MVUCSQAKTKJ5EAABAAAAAEA8_usd": [
+      {"xy_m": [-1.07236, 0.56236], "yaw_deg": -152.40, "radius_m": 0.50, "yaw_tolerance_deg": 30},
+      {"xy_m": [-3.75897, 1.08963], "yaw_deg": -163.58, "radius_m": 0.50, "yaw_tolerance_deg": 30},
+      {"xy_m": [2.75558, 4.38431], "yaw_deg": -106.21, "radius_m": 0.75, "yaw_tolerance_deg": 45}
+    ],
+    "MVUHL5YKTKJ5EAABAAAAAAA8_usd": [
+      {"xy_m": [-5.1740, 2.5600], "yaw_deg": -57.91, "radius_m": 0.50, "yaw_tolerance_deg": 30}
+    ],
+    "MVUCSQAKTKJ5EAABAAAAADA8_usd": [
+      {"xy_m": [-1.80256, -7.84844], "yaw_deg": -32.10, "radius_m": 0.45, "yaw_tolerance_deg": 30},
+      {"xy_m": [-1.18648, 1.72071], "yaw_deg": -98.95, "radius_m": 0.45, "yaw_tolerance_deg": 30}
+    ],
+    "MVUCSQAKTKJ5EAABAAAAADY8_usd": [
+      {"xy_m": [-2.88155, 2.46527], "yaw_deg": -3.84, "radius_m": 0.50, "yaw_tolerance_deg": 30},
+      {"xy_m": [2.24665, -4.55994], "yaw_deg": 119.14, "radius_m": 0.45, "yaw_tolerance_deg": 25},
+      {"xy_m": [-0.34441, -3.06185], "yaw_deg": -60.34, "radius_m": 0.55, "yaw_tolerance_deg": 35}
+    ],
+    "MVUHLWYKTKJ5EAABAAAAAAI8_usd": [
+      {"xy_m": [3.25396, 2.66444], "yaw_deg": 163.88, "radius_m": 0.50, "yaw_tolerance_deg": 30},
+      {"xy_m": [0.99798, -0.41173], "yaw_deg": 128.56, "radius_m": 0.50, "yaw_tolerance_deg": 30}
+    ],
+    "MWAX5JYKTKJZ2AABAAAAAEA8_usd": [
+      {"xy_m": [-0.80916, 3.03537], "yaw_deg": -126.70, "radius_m": 0.55, "yaw_tolerance_deg": 35},
+      {"xy_m": [1.78378, -3.41723], "yaw_deg": 114.18, "radius_m": 0.50, "yaw_tolerance_deg": 30},
+      {"xy_m": [-4.04535, 1.60296], "yaw_deg": 159.42, "radius_m": 0.55, "yaw_tolerance_deg": 35}
+    ]
+  },
+  "description": "异常黑色且无几何命中的连通区域拒收；普通黑色物体和真实阴影不按颜色删除。"
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "free_id": 0,
+  "ignore_index": 255,
+  "classes": [
+    {"id": 1, "name": "floor", "label": "地面", "source": ["ground", "floor"]},
+    {"id": 2, "name": "carpet", "label": "地毯与地垫", "source": ["carpet", "rug", "doormat"]},
+    {"id": 3, "name": "wall", "label": "墙与柱", "source": ["wall", "walls", "column", "baseboard", "skirting", "partition", "lowernorthwall", "lowersouthwall", "lowerwestwall", "lowereastwall", "greywall", "wallpaper", "walla_6m"]},
+    {"id": 4, "name": "door", "label": "门", "source": ["door", "doors", "doorframe", "doorleaf"]},
+    {"id": 5, "name": "window", "label": "窗与玻璃隔断", "source": ["window", "windows", "windowframe", "windowglass", "glasspartition"]},
+    {"id": 6, "name": "threshold", "label": "门槛与台阶", "source": ["threshold", "stair", "stairs", "staircase", "stairtread", "stairriser", "doorthreshold", "transitionstrip"]},
+    {"id": 7, "name": "furniture", "label": "家具", "source": ["chair", "chairs", "stool", "table", "desk", "couch", "sofa", "armchair", "sofa_chair", "sofachair", "sofabed", "teatable", "bed", "cabinet", "chestofdrawers", "nightstand", "shoecabinet", "shoe_cabinet", "sideboardcabinet", "bookshelf", "shelf", "shelves", "rack", "shelving", "tvstand", "tv_stand", "counter", "workbench"]},
+    {"id": 8, "name": "equipment", "label": "设备与设施", "source": ["refrigerator", "washingmachine", "dishwasher", "microwave", "electriccooker", "oven", "tv", "monitor", "fan", "toilet", "bathtub", "sink", "faucet", "extractorhood", "coffeemaker", "coffee_maker", "hearth", "fireextinguisher"]},
+    {"id": 9, "name": "plant", "label": "植物", "source": ["plant", "plants", "plantpot", "pottedplant"]},
+    {"id": 10, "name": "small_object", "label": "散放物品", "source": ["shoe", "shoes", "slipper", "toy", "clothes", "towel", "box", "boxes", "carton", "basket", "backpack", "bag", "trash", "trashcan", "bin", "book", "bottle", "cup", "bowl", "plate", "pot", "pan", "tray", "pillow", "keyboard", "mouse", "pen", "laptop", "telephone", "pallet", "pallets", "cable", "cord", "cloth"]}
+  ],
+  "verified_semantic_instances": {
+    "r2-conference": [[3,"Towel_Room\\d+_(?:wall_(?:side|back|corner)|wood_wall)(?:\\d+)?(?:_\\d+)*"],[5,"Towel_Room\\d+_window_frame_(?:bottom|corner)(?:\\d+)?(?:_\\d+)*"]],
+    "r2-hospital": [[3,"Geo_M\\d+_(?:SideWallPanel|SideWall|BaseWall(?:Side|Corner)?|WallPanel|WindowWall(?:Left|Right)|DoorWall|TrimInsideSide|TrimStrate(?:Side|Inside)?|TrimTwoCorner)(?:\\d+)?(?:_\\d+)*|Geo_W_(?:WallBase|TrimStrateBase)(?:\\d+)?(?:_\\d+)*"],[4,"Geo_M\\d+_DoorFrame(?:\\d+)?(?:_\\d+)*"],[7,"SM_(?:ShelfSet_01a|HospitalBed_0[12][bd])(?:\\d+)?(?:_\\d+)*"]],
+    "r2-classroom": [[7,"Geometry/(?:ChairWood|Lectern)(?:_\\d+)?"]],
+    "office": [[3,"SM_Wall_corner_inside(?:\\d+)?(?:_\\d+)*"],[7,"SM_(?:ReceptionTableCornerOutside|ReceptionTableStraight|Cupboard)(?:\\d+)?(?:_\\d+)*"]],
+    "warehouse": [[7,"SM_(?:RackFrame|Rackshield)(?:\\d+)?(?:_\\d+)*"],[10,"SM_PaletteA(?:\\d+)?(?:_\\d+)*|KLT_Bins"]],
+    "white": [[7,"Geometry/SofaLeather(?:_\\d+)?"]],
+    "modern": [[3,"Completion/ClosingWall"]],
+    "r2-simple-room": [[7,"table_low(?:\\d+)?(?:_\\d+)*"]],
+    "pool-bathroom2": [[3,"Geometry/WallRight"]],
+    "pool-bathroom": [[8,"Geometry/Bathtube(?:_\\d+)?"]]
+  },
+  "verified_semantic_assets": {
+    "MVUCSQAKTKJ5EAABAAAAABI8_usd": {"74b4a5240c496fc04d888d512300bbb2":2},
+    "MVUCSQAKTKJ5EAABAAAAAAI8_usd": {"92faa91b4895bd3d59d6c57629dd25eb":2},
+    "MWAX5JYKTKJZ2AABAAAAAEA8_usd": {"503f549c16fa83762e57bc4bd3a87c3e":2},
+    "MVUHLWYKTKJ5EAABAAAAAAQ8_usd": {"b7b494a245c46977378ffe9bcc74f1a7":2},
+    "MVUCSQAKTKJ5EAABAAAAADI8_usd": {"d4b7a23e50e1ce50caa854fafa845e37":2},
+    "MWBGLKQKTKJZ2AABAAAAACA8_usd": {"25088b2f997ecbbb9afd4ab64367cf76":2},
+    "MVUHLWYKTKJ5EAABAAAAACQ8_usd": {"ea9d428150762061330a8be0db250b4c":2}
+  },
+  "verified_flat_carpets": {
+    "MV7J6NIKTKJZ2AABAAAAADI8_usd": {
+      "a80394c95a7875638747dbc865485c65": 0.010,
+      "16d9bc7b595194a9b4c8df8335a8e93e": 0.008
+    },
+    "MVUCSQAKTKJ5EAABAAAAACY8_usd": {
+      "2ae691dcacb1eeb10d72bb200f697eb3": 0.011
+    }
+  },
+  "verified_legacy_carpet_planes": {
+    "modern": {
+      "/World/Scene/Environment/Geometry/Rug": [0.0033, 0.002]
+    },
+    "pool-bathroom": {
+      "/World/Scene/Environment/Geometry/Rug": [0.0045, 0.002]
+    },
+    "pool-bedroom": {
+      "/World/Scene/Environment/Geometry/Carpet_0001": [0.0003, 0.001]
+    },
+    "white": {
+      "/World/Scene/Environment/Geometry/Carpet": [0.0142, 0.0025]
+    }
+  },
+  "flat_plane_tolerance_m": 0.002
+}

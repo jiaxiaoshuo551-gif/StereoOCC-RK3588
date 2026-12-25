@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "calibration": "calibration.json",
+  "render_size": [
+    1280,
+    720
+  ],
+  "network_size": [
+    640,
+    360
+  ],
+  "grid": {
+    "axis_order": [
+      "forward",
+      "left",
+      "up"
+    ],
+    "minimum_m": [
+      0,
+      -1.5,
+      -0.48
+    ],
+    "shape": [
+      100,
+      100,
+      32
+    ],
+    "voxel_m": 0.03,
+    "orientation": "rig_attached"
+  },
+  "camera": {
+    "height_range_m": [
+      0.12,
+      0.25
+    ],
+    "pitch_down_range_deg": [
+      0,
+      15
+    ],
+    "roll_range_deg": [
+      -3,
+      3
+    ],
+    "baseline_m": 0.06415002246978796
+  },
+  "labels": {
+    "free": 0,
+    "occupied": 1,
+    "unknown": 255,
+    "semantic_free": 0,
+    "semantic_floor": 1,
+    "semantic_obstacle": 2,
+    "semantic_unknown": 255
+  },
+  "seed": 42,
+  "rt_subframes": 8,
+  "description": "Archive full metric depth independent of OAD bins and BEV caches; retain per-scene USD and pixel IDs."
+}

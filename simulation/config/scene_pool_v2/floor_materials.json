@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "status": "awaiting_visual_review",
+  "assignment": "one fixed material per scene/layout, shared by both eyes and all poses",
+  "sampling_enabled": false,
+  "materials": [
+    {
+      "id": "wood_floor",
+      "title": "木地板 · 直铺",
+      "source": "https://polyhaven.com/a/wood_floor",
+      "license": "https://polyhaven.com/license",
+      "license_name": "CC0",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "physical_tile_m": [
+        1.6999996900558472,
+        1.6999996900558472
+      ],
+      "files": {
+        "diffuse": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+          "md5": "b7e927d2bf2f8f103820ff3890c8407c",
+          "size": 734493,
+          "local_name": "diffuse.jpg",
+          "sha256": "2a1c07687b6dbb214c4b9213739c6d92d425f1f0fc8ab3ac157f105d78240789"
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_rough_1k.jpg",
+          "md5": "36146634f1dbd1bc30cd071857584c10",
+          "size": 527754,
+          "local_name": "roughness.jpg",
+          "sha256": "061f1e1293251b2d28c76e3fac1ea9452b0e8648bb8f9b3728e09db386166e5c"
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+          "md5": "620f174d2c09b579c5d02d37b2106668",
+          "size": 423303,
+          "local_name": "normal.jpg",
+          "sha256": "452247f0d0d1b7fc7f8324ff3b6ed60bcc6de1405f4284eeb8d9bce90d4939c2"
+        }
+      }
+    },
+    {
+      "id": "herringbone_parquet",
+      "title": "木地板 · 人字拼",
+      "source": "https://polyhaven.com/a/herringbone_parquet",
+      "license": "https://polyhaven.com/license",
+      "license_name": "CC0",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "physical_tile_m": [
+        3.4000000953674316,
+        3.4000000953674316
+      ],
+      "files": {
+        "diffuse": {
+          "size": 829046,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_diff_1k.jpg",
+          "md5": "dae9d3dd6d8a2c2e387da22fd8228265",
+          "local_name": "diffuse.jpg",
+          "sha256": "d6c66492a6c4cfd4e8ed18c9cdd4e0303f3de4e04613d2adca8bc2b8f2dd2350"
+        },
+        "roughness": {
+          "size": 515202,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_rough_1k.jpg",
+          "md5": "180a5e058fb9529fdd07245f8a0a7702",
+          "local_name": "roughness.jpg",
+          "sha256": "6058f5a1d27cef64f40057370188fec65c34998868d202a944f346ad9866ed62"
+        },
+        "normal": {
+          "size": 373438,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_nor_gl_1k.jpg",
+          "md5": "c0a64eb61ea44add715c6fe29b958adf",
+          "local_name": "normal.jpg",
+          "sha256": "af6a822100fd6369bb75e43bb764f4a71ca41f521538ac796e92e681e3ad38f5"
+        }
+      }
+    },
+    {
+      "id": "floor_tiles_02",
+      "title": "浅色大块瓷砖",
+      "source": "https://polyhaven.com/a/floor_tiles_02",
+      "license": "https://polyhaven.com/license",
+      "license_name": "CC0",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "physical_tile_m": [
+        4.0,
+        4.0
+      ],
+      "files": {
+        "diffuse": {
+          "size": 354550,
+          "md5": "32de1779b8ddba55ad62df8d014264cd",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_02/floor_tiles_02_diff_1k.jpg",
+          "local_name": "diffuse.jpg",
+          "sha256": "05988d474ecb1f9cd48e65d978db88212252ef8b5af8ed3833395c1f86b2b469"
+        },
+        "roughness": {
+          "size": 304724,
+          "md5": "e32ffaaa6a49f4403af466c33f606fa2",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_02/floor_tiles_02_rough_1k.jpg",
+          "local_name": "roughness.jpg",
+          "sha256": "d4dd1404057206e2e22eea4d2de6b6c7b562ec0636b5d25887397aa7c94ec567"
+        },
+        "normal": {
+          "size": 156697,
+          "md5": "0018f27bf5486fcf939232dff86dc68e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_02/floor_tiles_02_nor_gl_1k.jpg",
+          "local_name": "normal.jpg",
+          "sha256": "5ce11f7e5f12a1d61588f226a79e27eb8b57b95d2f95d1d6cbde613110696669"
+        }
+      }
+    },
+    {
+      "id": "hangar_concrete_floor",
+      "title": "灰色哑光混凝土",
+      "source": "https://polyhaven.com/a/hangar_concrete_floor",
+      "license": "https://polyhaven.com/license",
+      "license_name": "CC0",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "physical_tile_m": [
+        2.0,
+        2.0
+      ],
+      "files": {
+        "diffuse": {
+          "size": 614854,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hangar_concrete_floor/hangar_concrete_floor_diff_1k.jpg",
+          "md5": "a073051aeaf7242f5e354ca4c89ac179",
+          "local_name": "diffuse.jpg",
+          "sha256": "8c365cc65bc3026045c4e3ecba9642cbe0bee1cf705edafe4a8fed5b78c08a4d"
+        },
+        "roughness": {
+          "size": 518102,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hangar_concrete_floor/hangar_concrete_floor_rough_1k.jpg",
+          "md5": "785ce74ed3a3c00dead34424c5e23749",
+          "local_name": "roughness.jpg",
+          "sha256": "84c37e42dd93de6c3743c7bca3558a7264cc6b8be3d0ae74babe0cdf98d5f877"
+        },
+        "normal": {
+          "size": 792876,
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hangar_concrete_floor/hangar_concrete_floor_nor_gl_1k.jpg",
+          "md5": "28309c8eaf4dbf8647255d75a5bb8282",
+          "local_name": "normal.jpg",
+          "sha256": "b1fc3146e62c5d5cd7859eb0d8174480e1ea87c80c92ba4364229547d1f8dda7"
+        }
+      }
+    }
+  ],
+  "review_notes": {
+    "herringbone_parquet": "用户否决旧高光饰面；当前使用哑光修订，禁止把旧版当已验收住宅默认。",
+    "hangar_concrete_floor": "工业类地面候选，住宅中仅作同机位材质对照，不作为住宅默认。",
+    "wood_floor": "用户否决旧版大块白色高光；当前已渲染哑光饰面修订，网页默认展示，仍待验收。"
+  }
+}

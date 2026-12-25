@@ -1,0 +1,96 @@
+augment:
+  blur: 0.1
+  brightness: 0.25
+  color: 0.08
+  contrast: 0.2
+  eye_gain: 0.04
+  gamma: 0.15
+  mirror: 0.5
+  noise: 0.2
+  shift: 0.05
+batch: 16
+beta_px: 1.0
+bev_channels:
+- 64
+- 128
+- 256
+bf16: true
+cdf_weight: 0.1428859596423498
+ce_weight: 1.0
+checkpoint: weights/small_x1_e85.pt
+class_weights:
+- 1.0
+- 12.0
+- 10.5
+clip_grad: 1.0
+compile: false
+data: data
+depth_net: true
+depth_use_disparity_prob: false
+depth_weight: 0.5
+epochs: 60
+eval:
+  half_width_cells: 8
+  low_span_bins: 3
+  min_cluster: 4
+  narrow_width_cells: 3
+  near_cells: 33
+forward_cells: 64
+freeze_epochs: 5
+geometry_evidence: true
+hard:
+  cap_per_component: 3
+  full: 4
+  max_sites: 32
+  min_denom: 8
+  score: 0.55
+  tolerance: 2
+  weight: 0.02
+height_branch: false
+joint_occ_lr: 0.0003
+joint_stereo_lr: 3.0e-05
+lift_channels: 16
+log_steps: 25
+lovasz_weight: 1.0
+min_lr_ratio: 0.05
+occ_lr: 0.0003
+output: runs/occ192
+patience: 8
+positive:
+  cap_per_component: 4
+  max_sites: 24
+  min_denom: 8
+  score: 0.55
+  weight: 0.01
+prefetch: 2
+reg_weight: 0.5
+run: occ192
+seed: 161216
+semantic:
+  classes:
+  - ids:
+    - 1
+    name: floor
+    weight: 1.0
+  - ids:
+    - 3
+    - 4
+    - 5
+    name: fixed_structure
+    weight: 2.0
+  - ids:
+    - 7
+    - 8
+    name: furniture_equipment
+    weight: 1.5
+  - ids:
+    - 10
+    name: loose_items
+    weight: 5.0
+  loss_weight: 0.2
+single_head: true
+split: data/split.json
+stereo_config: stereo_depth/experiments/msca_compare/msca_fused_inverted_cost.yaml
+stereo_weight: 0.2
+weight_decay: 0.0001
+workers: 10

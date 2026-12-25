@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "status": "design_targets_pending_scene_review",
+  "lighting_mix_target": {"normal": 0.90, "mild_dim": 0.10},
+  "night_mode_enabled": false,
+  "description": "正常光照为主，少量轻度偏暗；阴影可以存在，主体结构与近地障碍仍须清楚。当前过暗失败画面不能充当暗光配额。",
+  "candidate_review_thresholds_not_accuracy_certificates": {
+    "normal_whole_image_median_luminance_below": 45,
+    "mild_dim_whole_image_median_luminance_below": 30,
+    "upper_region_fraction": 0.45,
+    "upper_region_max_rgb_below": 30,
+    "upper_dark_fraction_review_at": 0.50
+  },
+  "review_requirements": [
+    "直方图只作候选筛选，不能证明可辨识或保真",
+    "墙角、物体边缘、地面细节及近障碍仍可辨识",
+    "真实深色家具和正常阴影单独复核，不能仅按黑色删除",
+    "两目采用同一曝光策略；未验证的灯光范围不得随机批采",
+    "每个场景的正常和轻暗设置分别验收，未通过设置不进入10万组"
+  ],
+  "wall_finish_policy": {
+    "goal": "接近真实乳胶漆、壁纸、瓷砖等表面，不把所有墙做成完全均匀色板",
+    "preserve_existing_wallpaper_tiles_and_native_textures": true,
+    "painted_finish_uses_metric_uv": true,
+    "retain_original_low_texture_wall_variants": true,
+    "pixel_noise_as_matchable_surface_texture": false,
+    "normal_texture_counts_as_geometry_depth": false,
+    "texture_strength_requires_close_and_far_view_review": true,
+    "low_texture_sampling_fraction": null,
+    "note": "现实白墙仍可能缺少双目匹配信息；表面材质改进不等于保证测距精度，不能为匹配率添加夸张斑点。"
+  },
+  "bulk_capture_implemented": false
+}

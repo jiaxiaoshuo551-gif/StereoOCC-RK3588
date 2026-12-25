@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>左目 OCC</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #101112; color: #c9cdd1; font-family: system-ui, sans-serif; }
+    main { width: min(100%, 1360px); padding: clamp(10px, 2vw, 24px); }
+    .views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); }
+    figure { margin: 0; }
+    figcaption { margin-block-end: 8px; font-size: 14px; }
+    .view { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #17191b; }
+    img, canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    canvas { pointer-events: none; }
+    p { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; font-size: 14px; background: #17191bcc; }
+    .recording { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin-block-start: 16px; font-size: 14px; }
+    .view-options, .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-block-start: 12px; font-size: 14px; }
+    .view-options label, .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .view-options label { cursor: pointer; min-height: 28px; }
+    .legend span::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: var(--swatch); }
+    button, .recording a { border: 1px solid #464b50; border-radius: 6px; padding: 8px 14px; background: #24272a; color: #f4f5f6; font: inherit; text-decoration: none; }
+    button:not(:disabled), .recording a { cursor: pointer; }
+    button:disabled { opacity: .5; }
+    button[data-recording] { border-color: #c24640; color: #ffaaa4; }
+    [hidden] { display: none; }
+    @media (max-width: 700px) { .views { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main aria-label="双目占用预览">
+    <div class="views">
+      <figure>
+        <figcaption>左目</figcaption>
+        <div class="view">
+          <img id="left" alt="校正后的实时左目" hidden>
+          <p id="status" role="status">等待相机画面</p>
+        </div>
+      </figure>
+      <figure>
+        <figcaption>左目 + 体素方块</figcaption>
+        <div class="view">
+          <img id="left-with-overlay" alt="同一帧左目上的体素方块" hidden>
+          <canvas id="overlay" width="640" height="360" aria-hidden="true"></canvas>
+        </div>
+      </figure>
+    </div>
+    <div class="view-options" role="group" aria-label="体素显示">
+      <label><input id="filter-isolated" type="checkbox">26 邻域滤波</label>
+      <label><input id="class-colors" type="checkbox">类别配色</label>
+      <label><input id="show-floor" type="checkbox">显示地面</label>
+    </div>
+    <div class="legend" aria-label="类别图例" hidden>
+      <span data-voxel-class="1">地面</span>
+      <span data-voxel-class="2">固定结构</span>
+      <span data-voxel-class="3">家具与设备</span>
+      <span data-voxel-class="4">散放物品</span>
+    </div>
+    <div class="recording" aria-label="视频录制">
+      <button id="record" type="button" disabled>开始录制</button>
+      <a id="recording-download" hidden>下载视频</a>
+      <span id="recording-status" role="status"></span>
+    </div>
+  </main>
+  <script src="/three.min.js"></script>
+  <script src="/voxel-visibility.js"></script>
+  <script src="/preview.js"></script>
+</body>
+</html>
