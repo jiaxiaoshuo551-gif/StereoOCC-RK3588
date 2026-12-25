@@ -11,7 +11,9 @@
 
 ## 魔搭分片恢复
 
-从 [魔搭 StereoOCC-Indoor](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 下载到独立目录。完整库约需 267 GB 解压空间，另留压缩包及临时文件空间。请确认已获得相应访问权限。若尚未出现 manifest.json，表示上传仍在进行。
+优先使用 [公开 StereoOCC-GRScenes](https://www.modelscope.cn/datasets/jxs123/StereoOCC-GRScenes)（129 个分片）。请保留其自带的 split.json，避免用完整实验清单覆盖。公开版的 2,092 帧测试集与完整实验使用的 3,299 帧不同。
+
+有权限时也可从 [私有 StereoOCC-Indoor](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 下载到独立目录。完整库约需 267 GB 解压空间，另留压缩包及临时文件空间。请确认已获得相应访问权限。若尚未出现 manifest.json，表示上传仍在进行。
 
 在下载目录使用 Python 3.12 安装 zstandard，运行以下命令。将 /path/to/project 替换为本仓库的实际路径。
 
@@ -24,7 +26,7 @@ python restore.py --out /path/to/project/data
 
 ## 训练与评估
 
-使用支持 BF16 的 NVIDIA GPU 和匹配的 PyTorch CUDA 版本。所有命令从仓库根目录执行。将原始数据置于 `data/`，按下方脚本恢复合并后的清单。自建数据可以替换清单，在 train、val、test 中分别提供相对目录数组，在 camera 中填写与样本对应的内参、基线和图像大小。不同集合应按场景隔离。
+使用支持 BF16 的 NVIDIA GPU 和匹配的 PyTorch CUDA 版本。所有命令从仓库根目录执行。以下恢复清单命令只用于已持有原始完整数据的情况，魔搭下载用户直接从 train.py --check 开始。将原始数据置于 `data/`，按下方脚本恢复合并后的清单。自建数据可以替换清单，在 train、val、test 中分别提供相对目录数组，在 camera 中填写与样本对应的内参、基线和图像大小。不同集合应按场景隔离。
 
 ```bash
 python -c "import gzip,pathlib; p=pathlib.Path('data'); p.mkdir(exist_ok=True); (p/'split.json').write_bytes(gzip.decompress(pathlib.Path('reports/expanded_split.json.gz').read_bytes()))"

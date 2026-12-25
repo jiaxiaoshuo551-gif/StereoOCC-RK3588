@@ -5,7 +5,7 @@
 
 ![低机位双目实拍与彩色体素叠加](docs/media/preview.gif)
 
-[魔搭数据集](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) · [实机演示](#实机演示) · [快速推理](#快速推理) · [训练与数据](docs/training.md) · [RK3588 部署](deploy/rk3588/README.md) · [评估记录](reports/test_report.json)
+[公开数据集 · ModelScope](https://www.modelscope.cn/datasets/jxs123/StereoOCC-GRScenes) · [实机演示](#实机演示) · [快速推理](#快速推理) · [训练与数据](docs/training.md) · [RK3588 部署](deploy/rk3588/README.md) · [评估记录](reports/test_report.json)
 
 | 输入 | 感知范围（前 × 横 × 高） | 分辨率 | 语义 |
 | --- | --- | --- | --- |
@@ -13,7 +13,9 @@
 
 ## 数据集
 
-[StereoOCC-Indoor · ModelScope](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 收录了低机位双目 RGB、光轴深度、左目语义占用标签与标定信息。完整训练划分为 76,280 / 7,267 / 3,299 组。访问条件和来源许可请查阅数据集主页。
+[StereoOCC-GRScenes](https://www.modelscope.cn/datasets/jxs123/StereoOCC-GRScenes) · **64,663 组双目观测，78 个场景**。公开版仅包含 GRScenes 原布局衍生数据，含校正双目图、光轴深度、语义体素和标定。训练 / 验证 / 测试分别为 57,361 / 5,210 / 2,092 组。基于 [GRScenes](https://huggingface.co/datasets/InternRobotics/GRScenes) 渲染并生成标签，按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 共享。
+
+[完整实验备份 · 私有](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 共 86,846 组，包含额外场景与道具。下文评估基于完整实验测试集，不能直接作为公开子集成绩。
 
 分片数据以 `manifest.json` 为完整标志。下载及恢复步骤见 [数据准备](docs/training.md#魔搭分片恢复)。
 
