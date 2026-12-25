@@ -5,11 +5,17 @@
 
 ![低机位双目实拍与彩色体素叠加](docs/media/preview.gif)
 
-[实机演示](#实机演示) · [快速推理](#快速推理) · [训练与数据](docs/training.md) · [RK3588 部署](deploy/rk3588/README.md) · [评估记录](reports/test_report.json)
+[魔搭数据集](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) · [实机演示](#实机演示) · [快速推理](#快速推理) · [训练与数据](docs/training.md) · [RK3588 部署](deploy/rk3588/README.md) · [评估记录](reports/test_report.json)
 
 | 输入 | 感知范围（前 × 横 × 高） | 分辨率 | 语义 |
 | --- | --- | --- | --- |
 | 已校正双目 RGB，各 640 × 360 | 1.92 × 2.40 × 0.96 m | 3 cm，64 × 80 × 32 | 空闲、地面、固定结构、家具设备、散放物品 |
+
+## 数据集
+
+[StereoOCC-Indoor · ModelScope](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 收录了低机位双目 RGB、光轴深度、左目语义占用标签与标定信息。完整训练划分为 76,280 / 7,267 / 3,299 组。访问条件和来源许可请查阅数据集主页。
+
+分片数据以 `manifest.json` 为完整标志。下载及恢复步骤见 [数据准备](docs/training.md#魔搭分片恢复)。
 
 ## 实机演示
 

@@ -9,6 +9,19 @@
 
 先在原划分训练至第 49 轮，随后在保持验证集和测试集的前提下加入 7,643 对训练数据。继承优化器和调度状态，重置早停计数，最终在第 59 轮停止。仓库只提供模型参数、配置、划分和指标，不包含原始训练集或历史优化器快照。从合并集重新训练的结果可能不同。
 
+## 魔搭分片恢复
+
+从 [魔搭 StereoOCC-Indoor](https://www.modelscope.cn/datasets/jxs123/StereoOCC-Indoor) 下载到独立目录。完整库约需 267 GB 解压空间，另留压缩包及临时文件空间。请确认已获得相应访问权限。若尚未出现 manifest.json，表示上传仍在进行。
+
+在下载目录使用 Python 3.12 安装 zstandard，运行以下命令。将 /path/to/project 替换为本仓库的实际路径。
+
+```bash
+python -m pip install zstandard
+python restore.py --out /path/to/project/data
+```
+
+只做评估可下载根目录文件和全部 shards/test-*.tar.zst，运行时追加 `--split test`。脚本先核对各分片 SHA-256 再逐个解压。已恢复 split.json 时无需重新生成清单。测试以实际下载的划分为准。
+
 ## 训练与评估
 
 使用支持 BF16 的 NVIDIA GPU 和匹配的 PyTorch CUDA 版本。所有命令从仓库根目录执行。将原始数据置于 `data/`，按下方脚本恢复合并后的清单。自建数据可以替换清单，在 train、val、test 中分别提供相对目录数组，在 camera 中填写与样本对应的内参、基线和图像大小。不同集合应按场景隔离。
